@@ -137,6 +137,17 @@ a { color: inherit; }
   border-color: var(--gold); border-width: 3px 3px 0; padding-bottom: 12px; margin-top: -3px;
 }
 .tabs .star { width: 14px; height: 14px; vertical-align: -2px; }
+.tabs a { line-height: 1.25; }
+.toc .acc { line-height: 1; }
+.tabs .acc { font-family: "Liberation Serif", serif; font-weight: 700; line-height: 1; }
+.listen { text-align: center; margin: 22px 0 0; }
+.listen a { display: inline-flex; align-items: center; gap: 9px; padding: 9px 18px; border: 1.5px solid var(--gold); border-radius: 999px;
+  color: var(--green); text-decoration: none; font-size: 17px; background: rgba(255,255,255,.18); }
+.listen a:hover { background: #ead4b6; }
+.listen svg { width: 22px; height: 22px; flex: none; }
+.listen circle { fill: var(--green); }
+.listen path { fill: none; stroke: var(--paper); stroke-width: 1.8; stroke-linecap: round; }
+.listen + .download { margin-top: 12px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 body { padding-top: 16px; }
 
