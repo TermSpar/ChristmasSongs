@@ -109,6 +109,34 @@
       "note": "The refrain is sung before the first verse and after every verse.",
       "credits": {
         "wordsAndMusic": "Piae Cantiones, 1582"
+      },
+      "harmony": {
+        "label": "All parts",
+        "scores": [
+          {
+            "src": "parts.svg",
+            "phone": "parts-phone.svg",
+            "alt": "Gaudete, soprano, alto, tenor and bass"
+          }
+        ],
+        "note": "Sopranos sing the melody; altos, tenors and basses sing the lines below it, all in the same rhythm. The tenor and bass parts are written in treble clef and sound an octave lower, as the little 8 under the clef shows. The refrain is sung before the first verse and after every verse; verses 2 to 4 are below.",
+        "verses": {
+          "start": 2,
+          "lines": [
+            [
+              "Deus homo factus est, natura mirante;",
+              "Mundus renovatus est a Christo regnante."
+            ],
+            [
+              "Ezechiélis porta clausa pertránsitur;",
+              "Unde lux est orta, salus invenitur."
+            ],
+            [
+              "Ergo nostra contio psallat jam in lustro;",
+              "Benedicat Domino: salus Regi nostro."
+            ]
+          ]
+        }
       }
     },
     {

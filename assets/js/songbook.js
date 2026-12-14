@@ -172,7 +172,7 @@
       v.scores.map(function (sc) { return scoreBlock(s, sc); }).join("") +
       (harmony ? "" : versesBlock(s.verses)) +
       (v.note ? '<p class="note">' + esc(v.note) + "</p>" : "") +
-      (harmony && s.verses ? versesBlock(s.verses) : "") +
+      (harmony && (v.verses || s.verses) ? versesBlock(v.verses || s.verses) : "") +
       creditsBlock(s.credits);
 
     app.innerHTML = sheet(s.style || "", head + body) + pagerBlock(i);
