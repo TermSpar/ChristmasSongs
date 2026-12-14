@@ -1,0 +1,325 @@
+{
+  "title": "Weihnachtslieder",
+  "cover": {
+    "picture": "cover.jpg",
+    "alt": "Mary with the Christ Child and singing angels"
+  },
+  "playlist": {
+    "label": "Christmas Caroling",
+    "url": "https://open.spotify.com/playlist/1djpwgSwjuoRlCqeICa4es"
+  },
+  "pdf": "downloads/Weihnachtslieder.pdf",
+  "songs": [
+    {
+      "slug": "the-angel-gabriel",
+      "title": "The Angel Gabriel",
+      "tab": "Angel Gabriel",
+      "color": "navy",
+      "scores": [
+        {
+          "src": "score.svg",
+          "phone": "score-phone.svg"
+        }
+      ],
+      "credits": {
+        "words": "S. Baring-Gould, after the Basque",
+        "music": "Basque folk melody"
+      }
+    },
+    {
+      "slug": "veni-veni-emmanuel",
+      "title": "Veni, veni Emmanuel",
+      "tab": "Veni Emmanuel",
+      "color": "burgundy",
+      "picture": "prophets.jpg",
+      "scores": [
+        {
+          "lines": 20,
+          "src": "line-{n}.svg"
+        }
+      ],
+      "credits": {
+        "words": "after the O Antiphons",
+        "music": "French processional, 15th century"
+      }
+    },
+    {
+      "slug": "god-rest-ye-merry-gentlemen",
+      "title": "God Rest Ye Merry, Gentlemen",
+      "tab": "God Rest Ye",
+      "color": "green",
+      "scores": [
+        {
+          "src": "score.svg",
+          "phone": "score-phone.svg"
+        }
+      ],
+      "credits": {
+        "words": "English, 18th century",
+        "music": "English folk melody"
+      }
+    },
+    {
+      "slug": "gaudete",
+      "title": "Gaudete",
+      "tab": "Gaudete",
+      "color": "burgundy",
+      "scores": [
+        {
+          "src": "score.svg",
+          "phone": "score-phone.svg"
+        }
+      ],
+      "note": "The refrain is sung before the first verse and after every verse.",
+      "credits": {
+        "wordsAndMusic": "Piae Cantiones, 1582"
+      }
+    },
+    {
+      "slug": "stille-nacht",
+      "title": "Stille Nacht",
+      "tab": "Stille Nacht",
+      "color": "burgundy",
+      "picture": "child.jpg",
+      "scores": [
+        {
+          "src": "score.svg",
+          "phone": "score-phone.svg"
+        }
+      ],
+      "credits": {
+        "words": "Joseph Mohr, 1816",
+        "music": "Franz Xaver Gruber, 1818"
+      }
+    },
+    {
+      "slug": "what-child-is-this",
+      "title": "What Child Is This?",
+      "tab": "What Child",
+      "color": "green",
+      "picture": "nativity.jpg",
+      "scores": [
+        {
+          "src": "score.png"
+        }
+      ]
+    },
+    {
+      "slug": "hark-the-herald-angels-sing",
+      "title": "Hark! The Herald Angels Sing",
+      "tab": "Hark! The Herald",
+      "color": "burgundy",
+      "scores": [
+        {
+          "src": "score.svg",
+          "phone": "score-phone.svg"
+        }
+      ],
+      "credits": {
+        "words": "Charles Wesley, 1739",
+        "music": "Felix Mendelssohn, 1840"
+      }
+    },
+    {
+      "slug": "the-first-noel",
+      "title": "The First Noel",
+      "tab": "The First Noel",
+      "color": "navy",
+      "scores": [
+        {
+          "src": "score.svg",
+          "phone": "score-phone.svg"
+        }
+      ],
+      "credits": {
+        "wordsAndMusic": "English, before 1833"
+      }
+    },
+    {
+      "slug": "o-pure-virgin",
+      "title": "O Pure Virgin",
+      "tab": "O Pure Virgin",
+      "color": "navy",
+      "subtitle": "Agní Parthéne",
+      "scores": [
+        {
+          "src": "score.svg",
+          "phone": "score-phone.svg"
+        }
+      ],
+      "credits": {
+        "words": "St. Nektarios of Aegina",
+        "music": "Bishop Basil"
+      }
+    },
+    {
+      "slug": "minuit-chretiens",
+      "title": "Minuit, chrétiens",
+      "tab": "Minuit, chrétiens",
+      "color": "navy",
+      "subtitle": "O Holy Night",
+      "picture": "nativity.jpg",
+      "scores": [
+        {
+          "label": "Verse 1 · French, with pronunciation",
+          "src": "french.svg",
+          "phone": "french-phone.svg",
+          "alt": "Minuit, chrétiens"
+        },
+        {
+          "label": "Verses 1 & 2 · English (solo voice)",
+          "src": "english.svg",
+          "phone": "english-phone.svg",
+          "alt": "O Holy Night"
+        }
+      ],
+      "credits": {
+        "words": "Placide Cappeau, 1843; English: John S. Dwight",
+        "music": "Adolphe Adam, 1847"
+      }
+    },
+    {
+      "slug": "magnificat",
+      "title": "Magnificat",
+      "tab": "Magnificat",
+      "color": "navy",
+      "subtitle": "Ad Vesperas · Tonus octavus, in G",
+      "scores": [
+        {
+          "src": "score.jpg",
+          "style": "folio"
+        }
+      ],
+      "credits": {
+        "words": "Luke 1:46–55",
+        "music": "Gregorian, eighth mode"
+      }
+    },
+    {
+      "slug": "es-ist-ein-ros-entsprungen",
+      "title": "Es ist ein Ros entsprungen",
+      "tab": "Es ist ein Ros",
+      "color": "burgundy",
+      "picture": "prophets.jpg",
+      "scores": [
+        {
+          "src": "score.svg",
+          "phone": "score-phone.svg"
+        }
+      ],
+      "credits": {
+        "words": "Trier, 1587–88",
+        "music": "Köln, 1599"
+      }
+    },
+    {
+      "slug": "puer-natus-in-bethlehem",
+      "title": "Puer natus in Bethlehem",
+      "tab": "Puer natus",
+      "color": "green",
+      "scores": [
+        {
+          "src": "score.svg",
+          "phone": "score-phone.svg"
+        }
+      ],
+      "verses": {
+        "start": 2,
+        "lines": [
+          [
+            "Assumpsit carnem Filius, *alleluia,*",
+            "Dei Patris altissimus. *Alleluia, alleluia.*"
+          ],
+          [
+            "Per Gabrielem nuntium, *alleluia,*",
+            "Virgo concepit Filium. *Alleluia, alleluia.*"
+          ],
+          [
+            "Tamquam sponsus de thalamo, *alleluia,*",
+            "Processit matris utero. *Alleluia, alleluia.*"
+          ],
+          [
+            "Hic jacet in praesepio, *alleluia,*",
+            "Qui regnat sine termino. *Alleluia, alleluia.*"
+          ],
+          [
+            "Cognovit bos et asinus, *alleluia,*",
+            "Quod puer erat Dominus. *Alleluia, alleluia.*"
+          ],
+          [
+            "Reges de Saba veniunt, *alleluia,*",
+            "Aurum, thus, myrrham offerunt. *Alleluia, alleluia.*"
+          ],
+          [
+            "Intrantes domum invicem, *alleluia,*",
+            "Novum salutant Principem. *Alleluia, alleluia.*"
+          ],
+          [
+            "De matre natus virgine, *alleluia,*",
+            "Sine virili semine; *Alleluia, alleluia.*"
+          ],
+          [
+            "Sine serpentis vulnere, *alleluia,*",
+            "De nostro venit sanguine; *Alleluia, alleluia.*"
+          ],
+          [
+            "In carne nobis similis, *alleluia,*",
+            "Peccato sed dissimilis; *Alleluia, alleluia.*"
+          ],
+          [
+            "Ut redderet nos homines, *alleluia,*",
+            "Deo et sibi similes. *Alleluia, alleluia.*"
+          ],
+          [
+            "In hoc natali gaudio, *alleluia,*",
+            "Benedicamus Domino. *Alleluia, alleluia.*"
+          ],
+          [
+            "Laudetur sancta Trinitas, *alleluia,*",
+            "Deo dicamus gratias. *Alleluia, alleluia.*"
+          ]
+        ],
+        "after": "After each verse: *In cordis jubilo Christum natum adoremus, cum novo cantico.*"
+      },
+      "style": "chant",
+      "credits": {
+        "words": "Latin, 14th century",
+        "music": "Gregorian, first mode"
+      }
+    },
+    {
+      "slug": "ave-maris-stella",
+      "title": "Ave maris stella",
+      "tab": "Ave maris stella",
+      "color": "navy",
+      "style": "chant",
+      "scores": [
+        {
+          "src": "score.svg",
+          "phone": "score-phone.svg"
+        }
+      ],
+      "credits": {
+        "words": "Latin, 9th century",
+        "music": "Gregorian, first mode"
+      }
+    },
+    {
+      "slug": "alma-redemptoris-mater",
+      "title": "Alma Redemptoris Mater",
+      "tab": "Alma Redemptoris",
+      "color": "burgundy",
+      "style": "chant",
+      "scores": [
+        {
+          "src": "score.svg",
+          "phone": "score-phone.svg"
+        }
+      ],
+      "credits": {
+        "words": "attr. Hermannus Contractus, 11th century",
+        "music": "Gregorian, fifth mode"
+      }
+    }
+  ]
+}
