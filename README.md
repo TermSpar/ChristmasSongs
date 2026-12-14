@@ -52,7 +52,7 @@ That is all: the tab, the cover's contents list and the previous/next links upda
 | `subtitle` | no     | a line under the title |
 | `picture`  | no     | an image file in `assets/img/` |
 | `style`    | no     | `chant` for square-note chant (narrower score) |
-| `scores`   | yes    | one or more scores, shown in order; each has `src`, and may have `phone`, `label` (a heading above it) and `alt` |
+| `scores`   | yes    | one or more scores, shown in order; each has `src`, and may have `phone`, `label` (a heading above it) and `alt`; a picture score can instead have `phoneStrips` (`src` with `{n}`, `count`): smaller pieces shown one under another on phones |
 | `verses`   | no     | extra verses printed under the score: `start` (first verse number), `lines` (pairs of lines), `after` (a closing line); `*text*` is set in italics |
 | `note`     | no     | an italic note under the score |
 | `credits`  | no     | `{ "words": …, "music": … }` or `{ "wordsAndMusic": … }` |

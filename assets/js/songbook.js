@@ -106,6 +106,15 @@
       }
       return label + '<div class="score lines" role="img" aria-label="' + esc(alt) + '">' + imgs.join("") + "</div>";
     }
+    if (sc.phoneStrips) {   // a picture score: on phones, show it cut into short pieces that stay readable
+      var strips = [];
+      for (var k = 1; k <= sc.phoneStrips.count; k++) {
+        strips.push('<img src="' + dir + esc(sc.phoneStrips.src.replace("{n}", k < 10 ? "0" + k : k)) + '" alt="">');
+      }
+      return label +
+        '<div class="score only-wide"><img src="' + dir + esc(sc.src) + '" alt="' + esc(alt) + '"></div>' +
+        '<div class="score only-phone strips" role="img" aria-label="' + esc(alt) + '">' + strips.join("") + "</div>";
+    }
     return label + '<div class="score">' + scoreImage(dir, sc, alt) + "</div>";
   }
 

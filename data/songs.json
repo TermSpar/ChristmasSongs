@@ -147,7 +147,11 @@
       "picture": "nativity.jpg",
       "scores": [
         {
-          "src": "score.png"
+          "src": "score.png",
+          "phoneStrips": {
+            "src": "phone-{n}.png",
+            "count": 16
+          }
         }
       ],
       "harmony": {
@@ -267,7 +271,11 @@
       "scores": [
         {
           "src": "score.jpg",
-          "style": "folio"
+          "style": "folio",
+          "phoneStrips": {
+            "src": "phone-{n}.jpg",
+            "count": 24
+          }
         }
       ],
       "credits": {
@@ -284,7 +292,11 @@
         "scores": [
           {
             "src": "score.jpg",
-            "style": "folio"
+            "style": "folio",
+            "phoneStrips": {
+              "src": "phone-{n}.jpg",
+              "count": 24
+            }
           }
         ]
       }
@@ -466,6 +478,36 @@
             "phone": "score-phone.svg"
           }
         ]
+      }
+    },
+    {
+      "slug": "pater-ave-gloria",
+      "title": "Pater noster · Ave Maria · Gloria Patri",
+      "tab": "Pater · Ave · Gloria",
+      "color": "green",
+      "style": "chant",
+      "scores": [
+        {
+          "label": "Pater noster",
+          "src": "pater-noster.svg",
+          "phone": "pater-noster-phone.svg",
+          "alt": "Pater noster"
+        },
+        {
+          "label": "Ave Maria",
+          "src": "ave-maria.svg",
+          "phone": "ave-maria-phone.svg",
+          "alt": "Ave Maria"
+        },
+        {
+          "label": "Gloria Patri",
+          "src": "gloria-patri.svg",
+          "phone": "gloria-patri-phone.svg",
+          "alt": "Gloria Patri"
+        }
+      ],
+      "credits": {
+        "music": "Gregorian chant: Pater noster (tone C), Ave Maria and Gloria Patri in the first mode"
       }
     }
   ]
