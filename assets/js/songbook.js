@@ -2,7 +2,8 @@
  * Weihnachtslieder — builds the whole site from data/songs.json.
  *
  *   index.html            the cover (contents)
- *   index.html#<slug>     one song
+ *   index.html#<slug>     one song (melody)
+ *   index.html#<slug>-harmony   the same song for women and men, when it has one
  *
  * To add a song, see README.md: nothing in this file needs to change.
  */
@@ -135,30 +136,53 @@
       "</nav>";
   }
 
-  function renderSong(i) {
+  function versionTabs(s, harmony) {
+    if (!s.harmony) return "";
+    return '<nav class="versions" aria-label="Versions">' +
+      '<a href="#' + s.slug + '"' + (harmony ? "" : ' aria-current="page"') + ">Melody</a>" +
+      '<a href="#' + s.slug + '-harmony"' + (harmony ? ' aria-current="page"' : "") + ">" + esc(s.harmony.label) + "</a></nav>";
+  }
+
+  function droneBlock(s) {
+    var d = s.harmony.drone;
+    return '<aside class="drone"><img src="' + SCORES + s.slug + "/" + esc(d.src) + '" alt="Drone note: ' + esc(d.pitch) + '">' +
+      "<p>" + esc(d.text) + "</p></aside>";
+  }
+
+  function renderSong(i, harmony) {
     var s = book.songs[i];
+    var v = harmony ? s.harmony : s;
     var picture = s.picture ? '<img class="plate" src="' + IMG + esc(s.picture) + '" alt="">' : "";
     var head =
       '<header class="song-head' + (picture ? " with-picture" : "") + '">' + picture +
       '<div class="heading"><h1 class="title ' + esc(s.color || "burgundy") + '">' + fraktur(s.title) + "</h1>" +
-      (s.subtitle ? '<p class="subtitle">' + esc(s.subtitle) + "</p>" : "") + DIVIDER + "</div></header>";
+      (s.subtitle ? '<p class="subtitle">' + esc(s.subtitle) + "</p>" : "") + DIVIDER + "</div></header>" +
+      versionTabs(s, harmony);
     var body =
-      s.scores.map(function (sc) { return scoreBlock(s, sc); }).join("") +
-      versesBlock(s.verses) +
-      (s.note ? '<p class="note">' + esc(s.note) + "</p>" : "") +
+      (harmony && v.drone ? droneBlock(s) : "") +
+      v.scores.map(function (sc) { return scoreBlock(s, sc); }).join("") +
+      (harmony ? "" : versesBlock(s.verses)) +
+      (v.note ? '<p class="note">' + esc(v.note) + "</p>" : "") +
+      (harmony && s.verses ? versesBlock(s.verses) : "") +
       creditsBlock(s.credits);
 
     app.innerHTML = sheet(s.style || "", head + body) + pagerBlock(i);
-    document.title = s.title + " · " + book.title;
+    document.title = s.title + (harmony ? " (" + s.harmony.label + ")" : "") + " · " + book.title;
   }
 
   /* ---------------------------------------------------------------- routing */
 
   function route() {
     var slug = decodeURIComponent(location.hash.replace(/^#/, ""));
+    var harmony = false;
     var i = book.songs.findIndex(function (s) { return s.slug === slug; });
+    if (i < 0 && /-harmony$/.test(slug)) {
+      slug = slug.replace(/-harmony$/, "");
+      i = book.songs.findIndex(function (s) { return s.slug === slug && s.harmony; });
+      harmony = i >= 0;
+    }
     renderTabs(i < 0 ? null : slug);
-    if (i < 0) renderCover(); else renderSong(i);
+    if (i < 0) renderCover(); else renderSong(i, harmony);
     window.scrollTo(0, 0);
   }
 

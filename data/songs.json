@@ -24,6 +24,17 @@
       "credits": {
         "words": "S. Baring-Gould, after the Basque",
         "music": "Basque folk melody"
+      },
+      "harmony": {
+        "label": "Harmony",
+        "scores": [
+          {
+            "src": "harmony.svg",
+            "phone": "harmony-phone.svg",
+            "alt": "The Angel Gabriel, two voices"
+          }
+        ],
+        "note": "Women sing the melody on the upper staff; men sing the lower staff. The men's part is written in treble clef and sounds an octave lower, as the little 8 under the clef shows."
       }
     },
     {
@@ -41,6 +52,20 @@
       "credits": {
         "words": "after the O Antiphons",
         "music": "French processional, 15th century"
+      },
+      "harmony": {
+        "label": "With drone",
+        "drone": {
+          "src": "drone.svg",
+          "pitch": "D",
+          "text": "Men hold the chant's final note, D, under the whole chant: hum it, or sing it on “Ah”. Breathe at the bar lines, and not all at once, so the drone never stops. Women sing the chant above it."
+        },
+        "scores": [
+          {
+            "lines": 20,
+            "src": "line-{n}.svg"
+          }
+        ]
       }
     },
     {
@@ -57,6 +82,17 @@
       "credits": {
         "words": "English, 18th century",
         "music": "English folk melody"
+      },
+      "harmony": {
+        "label": "Harmony",
+        "scores": [
+          {
+            "src": "harmony.svg",
+            "phone": "harmony-phone.svg",
+            "alt": "God Rest Ye Merry, Gentlemen, two voices"
+          }
+        ],
+        "note": "Women sing the melody on the upper staff; men sing the lower staff. The men's part is written in treble clef and sounds an octave lower, as the little 8 under the clef shows."
       }
     },
     {
@@ -90,6 +126,17 @@
       "credits": {
         "words": "Joseph Mohr, 1816",
         "music": "Franz Xaver Gruber, 1818"
+      },
+      "harmony": {
+        "label": "Harmony",
+        "scores": [
+          {
+            "src": "harmony.svg",
+            "phone": "harmony-phone.svg",
+            "alt": "Stille Nacht, two voices"
+          }
+        ],
+        "note": "Women sing the melody on the upper staff; men sing the lower staff. The men's part is written in treble clef and sounds an octave lower, as the little 8 under the clef shows."
       }
     },
     {
@@ -102,7 +149,18 @@
         {
           "src": "score.png"
         }
-      ]
+      ],
+      "harmony": {
+        "label": "Harmony",
+        "scores": [
+          {
+            "src": "harmony.svg",
+            "phone": "harmony-phone.svg",
+            "alt": "What Child Is This?, two voices"
+          }
+        ],
+        "note": "Women sing the melody on the upper staff; men sing the lower staff. The men's part is written in treble clef and sounds an octave lower, as the little 8 under the clef shows."
+      }
     },
     {
       "slug": "hark-the-herald-angels-sing",
@@ -118,6 +176,17 @@
       "credits": {
         "words": "Charles Wesley, 1739",
         "music": "Felix Mendelssohn, 1840"
+      },
+      "harmony": {
+        "label": "Harmony",
+        "scores": [
+          {
+            "src": "harmony.svg",
+            "phone": "harmony-phone.svg",
+            "alt": "Hark! The Herald Angels Sing, two voices"
+          }
+        ],
+        "note": "Women sing the melody on the upper staff; men sing the lower staff. The men's part is written in treble clef and sounds an octave lower, as the little 8 under the clef shows."
       }
     },
     {
@@ -133,6 +202,17 @@
       ],
       "credits": {
         "wordsAndMusic": "English, before 1833"
+      },
+      "harmony": {
+        "label": "Harmony",
+        "scores": [
+          {
+            "src": "harmony.svg",
+            "phone": "harmony-phone.svg",
+            "alt": "The First Noel, two voices"
+          }
+        ],
+        "note": "Women sing the melody on the upper staff; men sing the lower staff. The men's part is written in treble clef and sounds an octave lower, as the little 8 under the clef shows."
       }
     },
     {
@@ -193,6 +273,20 @@
       "credits": {
         "words": "Luke 1:46–55",
         "music": "Gregorian, eighth mode"
+      },
+      "harmony": {
+        "label": "With drone",
+        "drone": {
+          "src": "drone.svg",
+          "pitch": "G",
+          "text": "Men hold the chant's final note, G, under the whole chant: hum it, or sing it on “Ah”. Breathe at the bar lines, and not all at once, so the drone never stops. Women sing the chant above it."
+        },
+        "scores": [
+          {
+            "src": "score.jpg",
+            "style": "folio"
+          }
+        ]
       }
     },
     {
@@ -210,6 +304,17 @@
       "credits": {
         "words": "Trier, 1587–88",
         "music": "Köln, 1599"
+      },
+      "harmony": {
+        "label": "Harmony",
+        "scores": [
+          {
+            "src": "harmony.svg",
+            "phone": "harmony-phone.svg",
+            "alt": "Es ist ein Ros entsprungen, two voices"
+          }
+        ],
+        "note": "Women sing the melody on the upper staff; men sing the lower staff. The men's part is written in treble clef and sounds an octave lower, as the little 8 under the clef shows."
       }
     },
     {
@@ -285,6 +390,20 @@
       "credits": {
         "words": "Latin, 14th century",
         "music": "Gregorian, first mode"
+      },
+      "harmony": {
+        "label": "With drone",
+        "drone": {
+          "src": "drone.svg",
+          "pitch": "D",
+          "text": "Men hold the chant's final note, D, under the whole chant: hum it, or sing it on “Ah”. Breathe at the bar lines, and not all at once, so the drone never stops. Women sing the chant above it."
+        },
+        "scores": [
+          {
+            "src": "score.svg",
+            "phone": "score-phone.svg"
+          }
+        ]
       }
     },
     {
@@ -302,6 +421,20 @@
       "credits": {
         "words": "Latin, 9th century",
         "music": "Gregorian, first mode"
+      },
+      "harmony": {
+        "label": "With drone",
+        "drone": {
+          "src": "drone.svg",
+          "pitch": "D",
+          "text": "Men hold the chant's final note, D, under the whole chant: hum it, or sing it on “Ah”. Breathe at the bar lines, and not all at once, so the drone never stops. Women sing the chant above it."
+        },
+        "scores": [
+          {
+            "src": "score.svg",
+            "phone": "score-phone.svg"
+          }
+        ]
       }
     },
     {
@@ -319,6 +452,20 @@
       "credits": {
         "words": "attr. Hermannus Contractus, 11th century",
         "music": "Gregorian, fifth mode"
+      },
+      "harmony": {
+        "label": "With drone",
+        "drone": {
+          "src": "drone.svg",
+          "pitch": "F",
+          "text": "Men hold the chant's final note, F, under the whole chant: hum it, or sing it on “Ah”. Breathe at the bar lines, and not all at once, so the drone never stops. Women sing the chant above it."
+        },
+        "scores": [
+          {
+            "src": "score.svg",
+            "phone": "score-phone.svg"
+          }
+        ]
       }
     }
   ]

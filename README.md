@@ -16,7 +16,7 @@ scores/<song>/          the sheet music for each song
 downloads/              the printable PDF songbook
 ```
 
-Each song has its own address, for example `…/index.html#gaudete`.
+Each song has its own address, for example `…/index.html#gaudete`; a song's harmony version is at `…/index.html#gaudete-harmony`.
 
 ## Add a song
 
@@ -56,6 +56,7 @@ That is all: the tab, the cover's contents list and the previous/next links upda
 | `verses`   | no     | extra verses printed under the score: `start` (first verse number), `lines` (pairs of lines), `after` (a closing line); `*text*` is set in italics |
 | `note`     | no     | an italic note under the score |
 | `credits`  | no     | `{ "words": …, "music": … }` or `{ "wordsAndMusic": … }` |
+| `harmony`  | no     | a second version shown as its own tab on the song page (address `#<slug>-harmony`): `label`, `scores`, optional `note`, and for chant an optional `drone` (`src`, `pitch`, `text`) |
 
 The cover title, painting, Spotify playlist and PDF link are set at the top of `songs.json`.
 
