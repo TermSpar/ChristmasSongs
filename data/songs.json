@@ -8,7 +8,7 @@
     "label": "Christmas Caroling",
     "url": "https://open.spotify.com/playlist/1djpwgSwjuoRlCqeICa4es"
   },
-  "pdf": "downloads/Weihnachtslieder.pdf",
+  "pdf": "downloads/Weihnachtslieder-Binder.pdf",
   "songs": [
     {
       "slug": "the-angel-gabriel",
@@ -35,7 +35,8 @@
           }
         ],
         "note": "Women sing the melody on the upper staff; men sing the lower staff. The men's part is written in treble clef and sounds an octave lower, as the little 8 under the clef shows."
-      }
+      },
+      "pdf": "downloads/songs/the-angel-gabriel.pdf"
     },
     {
       "slug": "veni-veni-emmanuel",
@@ -93,7 +94,8 @@
           }
         ],
         "note": "Women sing the melody on the upper staff; men sing the lower staff. The men's part is written in treble clef and sounds an octave lower, as the little 8 under the clef shows."
-      }
+      },
+      "pdf": "downloads/songs/god-rest-ye-merry-gentlemen.pdf"
     },
     {
       "slug": "gaudete",
@@ -137,7 +139,8 @@
             ]
           ]
         }
-      }
+      },
+      "pdf": "downloads/songs/gaudete.pdf"
     },
     {
       "slug": "stille-nacht",
@@ -165,7 +168,8 @@
           }
         ],
         "note": "Women sing the melody on the upper staff; men sing the lower staff. The men's part is written in treble clef and sounds an octave lower, as the little 8 under the clef shows."
-      }
+      },
+      "pdf": "downloads/songs/stille-nacht.pdf"
     },
     {
       "slug": "what-child-is-this",
@@ -192,7 +196,8 @@
           }
         ],
         "note": "Women sing the melody on the upper staff; men sing the lower staff. The men's part is written in treble clef and sounds an octave lower, as the little 8 under the clef shows."
-      }
+      },
+      "pdf": "downloads/songs/what-child-is-this.pdf"
     },
     {
       "slug": "hark-the-herald-angels-sing",
@@ -219,7 +224,8 @@
           }
         ],
         "note": "Women sing the melody on the upper staff; men sing the lower staff. The men's part is written in treble clef and sounds an octave lower, as the little 8 under the clef shows."
-      }
+      },
+      "pdf": "downloads/songs/hark-the-herald-angels-sing.pdf"
     },
     {
       "slug": "the-first-noel",
@@ -245,7 +251,8 @@
           }
         ],
         "note": "Women sing the melody on the upper staff; men sing the lower staff. The men's part is written in treble clef and sounds an octave lower, as the little 8 under the clef shows."
-      }
+      },
+      "pdf": "downloads/songs/the-first-noel.pdf"
     },
     {
       "slug": "o-pure-virgin",
@@ -262,7 +269,8 @@
       "credits": {
         "words": "St. Nektarios of Aegina",
         "music": "Bishop Basil"
-      }
+      },
+      "pdf": "downloads/songs/o-pure-virgin.pdf"
     },
     {
       "slug": "minuit-chretiens",
@@ -288,7 +296,8 @@
       "credits": {
         "words": "Placide Cappeau, 1843; English: John S. Dwight",
         "music": "Adolphe Adam, 1847"
-      }
+      },
+      "pdf": "downloads/songs/minuit-chretiens.pdf"
     },
     {
       "slug": "he-lay-in-a-manger",
@@ -304,7 +313,8 @@
             "count": 43
           }
         }
-      ]
+      ],
+      "pdf": "downloads/songs/he-lay-in-a-manger.pdf"
     },
     {
       "slug": "magnificat",
@@ -343,7 +353,8 @@
             }
           }
         ]
-      }
+      },
+      "pdf": "downloads/songs/magnificat.pdf"
     },
     {
       "slug": "es-ist-ein-ros-entsprungen",
@@ -371,7 +382,8 @@
           }
         ],
         "note": "Women sing the melody on the upper staff; men sing the lower staff. The men's part is written in treble clef and sounds an octave lower, as the little 8 under the clef shows."
-      }
+      },
+      "pdf": "downloads/songs/es-ist-ein-ros-entsprungen.pdf"
     },
     {
       "slug": "puer-natus-in-bethlehem",
@@ -424,7 +436,8 @@
             "phone": "score-phone.svg"
           }
         ]
-      }
+      },
+      "pdf": "downloads/songs/puer-natus-in-bethlehem.pdf"
     },
     {
       "slug": "ave-maris-stella",
@@ -455,7 +468,8 @@
             "phone": "score-phone.svg"
           }
         ]
-      }
+      },
+      "pdf": "downloads/songs/ave-maris-stella.pdf"
     },
     {
       "slug": "alma-redemptoris-mater",
@@ -486,7 +500,8 @@
             "phone": "score-phone.svg"
           }
         ]
-      }
+      },
+      "pdf": "downloads/songs/alma-redemptoris-mater.pdf"
     },
     {
       "slug": "pater-ave-gloria",
@@ -516,7 +531,8 @@
       ],
       "credits": {
         "music": "Gregorian chant: Pater noster (tone C), Ave Maria and Gloria Patri in the first mode"
-      }
+      },
+      "pdf": "downloads/songs/pater-ave-gloria.pdf"
     }
   ]
 }

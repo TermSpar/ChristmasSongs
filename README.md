@@ -56,6 +56,7 @@ That is all: the tab, the cover's contents list and the previous/next links upda
 | `verses`   | no     | extra verses printed under the score: `start` (first verse number), `lines` (pairs of lines), `after` (a closing line); `*text*` is set in italics |
 | `note`     | no     | an italic note under the score |
 | `credits`  | no     | `{ "words": …, "music": … }` or `{ "wordsAndMusic": … }` |
+| `pdf` | optional: path of this song's pages from the full PDF, offered as a download |
 | `harmony`  | no     | a second version shown as its own tab on the song page (address `#<slug>-harmony`): `label`, `scores`, optional `note` and `verses` (same form as above), and for chant an optional `drone` (`src`, `pitch`, `text`) |
 
 The cover title, painting, Spotify playlist and PDF link are set at the top of `songs.json`.
