@@ -291,6 +291,22 @@
       }
     },
     {
+      "slug": "he-lay-in-a-manger",
+      "title": "He Lay in a Manger",
+      "tab": "He Lay in a Manger",
+      "color": "navy",
+      "scores": [
+        {
+          "src": "score.png",
+          "alt": "He Lay in a Manger: alto solo, then soprano and tenor, then four parts",
+          "phoneStrips": {
+            "src": "phone-{n}.png",
+            "count": 43
+          }
+        }
+      ]
+    },
+    {
       "slug": "magnificat",
       "title": "Magnificat",
       "tab": "Magnificat",
